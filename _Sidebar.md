@@ -37,6 +37,14 @@
 * Editar Fórum
 * Deletar Fórum
 
-### User
+### Usuário
 
 * Realizar Login
+
+### Possíveis Respostas de Erros
+
+* Administrador
+* Coordenador
+* Formulário
+* Fórum
+* Usuário

@@ -1,7 +1,7 @@
 # Rotas de Administrador
 
 * `/api`
-  * [`/administrators`](#) - Rota de acesso para os coordenadores
+  * [`/administrators`](#) - Rota de acesso para os administradores
      * [`/`](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#lista-todos-os-administradores-get) - Lista todos os administradores (GET)
      * [`/:registration`](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#lista-um-administrador-get) - Lista um administrador (GET)
      * [`/`](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#criar-um-administrador-post) - Cria um administrador (POST)

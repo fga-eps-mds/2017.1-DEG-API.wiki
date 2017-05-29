@@ -2,7 +2,7 @@
 
 ## Rotas
 
-### Administrator
+### [Administrator](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador)
 
 * Lista Todos
 * Lista Um

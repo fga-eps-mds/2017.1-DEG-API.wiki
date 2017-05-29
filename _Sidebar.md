@@ -4,11 +4,11 @@
 
 ### [Administrator](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador)
 
-* Lista Todos
-* Lista Um
-* Criar Administrador
-* Editar Administrador
-* Deletar Administrador
+* [Lista Todos](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#lista-todos-os-administradores-get)
+* [Lista Um](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#lista-um-administrador-get)
+* [Criar Administrador](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#criar-um-administrador-post)
+* [Editar Administrador](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#edita-um-administrador-put)
+* [Deletar Administrador](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#deleta-um-administrador-delete)
 
 ### Coordenador
 

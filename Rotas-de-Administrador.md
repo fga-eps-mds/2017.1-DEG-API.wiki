@@ -5,8 +5,8 @@
      * [`/`](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#lista-todos-os-administradores-get) - Lista todos os administradores (GET)
      * [`/:registration`](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#lista-um-administrador-get) - Lista um administrador (GET)
      * [`/`](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#criar-um-administrador-post) - Cria um administrador (POST)
-     * [`/:registration`](#lista-todos-os-administradores-GET) - Edita um administrador (PUT)
-     * [`/:registration`](#) - Deleta um administrador (DELETE)
+     * [`/:registration`](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#edita-um-administrador-put) - Edita um administrador (PUT)
+     * [`/:registration`](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#deleta-um-administrador-delete) - Deleta um administrador (DELETE)
 
 ## Lista todos os administradores (GET)
 Envia uma requisição `GET` para a rota `/api/administrators`

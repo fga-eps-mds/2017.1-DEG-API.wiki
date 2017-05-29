@@ -9,7 +9,7 @@ O Fórum Permanente de Planejamento e Estratégias na Graduação é um projeto 
 
 * `/api` - Rota principal da aplicação
   * [`/coordinators`]() - Rota de acesso para os coordenadores
-  * [`/adminstrators`]() - Rota de acesso para os administradores
+  * [`/adminstrators`](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#) - Rota de acesso para os administradores
   * [`/forums`]() - Rota de acesso para os fóruns
   * [`/forms`]() - Rota de acesso para os formulários
   * [`/users`]() - Rota de controle comuns para os usuários

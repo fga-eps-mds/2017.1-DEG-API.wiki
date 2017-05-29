@@ -10,7 +10,7 @@
 * [Editar Administrador](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#edita-um-administrador-put)
 * [Deletar Administrador](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#deleta-um-administrador-delete)
 
-### Coordenador
+### [Coordenador](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Coordenador)
 
 * Lista Todos
 * Lista Um

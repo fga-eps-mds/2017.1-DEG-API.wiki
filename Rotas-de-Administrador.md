@@ -2,8 +2,8 @@
 
 * `/api`
   * [`/administrators`](#) - Rota de acesso para os coordenadores
-     * [`/`](#) - Lista todos os administradores (GET)
-     * [`/:registration`](#) - Lista um administrador (GET)
+     * [`/`](https://github.com/fga-gpp-mds/2017.1-DEG-API/wiki/Rotas-de-Administrador#lista-todos-os-administradores-get) - Lista todos os administradores (GET)
+     * [`/:registration`](#Lista-um-administrador-(GET)) - Lista um administrador (GET)
      * [`/`](#) - Cria um administrador (POST)
      * [`/:registration`](#) - Edita um administrador (PUT)
      * [`/:registration`](#) - Deleta um administrador (DELETE)
